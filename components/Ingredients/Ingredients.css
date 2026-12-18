@@ -1,0 +1,419 @@
+
+/* =========================================
+   INGREDIENTS SECTION
+========================================= */
+
+.ingredients-section {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  padding: 80px 0;
+  background: #f5f4f0;
+  color: #171614;
+}
+
+.ingredients-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+
+  background-image: linear-gradient(
+    to right,
+    transparent calc(100% - 1px),
+    rgba(73, 58, 45, 0.07) 100%
+  );
+
+  background-size: 300px 100%;
+}
+
+.ingredients-side-label {
+  position: absolute;
+  left: 29px;
+  top: 50%;
+
+  writing-mode: vertical-rl;
+  transform: translateY(-50%) rotate(180deg);
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+
+  color: #756f68;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.ingredients-container {
+  width: 89%;
+  max-width: 1700px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.ingredients-heading {
+  max-width: 900px;
+  margin-bottom: 85px;
+}
+
+.ingredients-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 35px;
+
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 5px;
+
+  color: #756f68;
+}
+
+.ingredients-eyebrow-square {
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+  background: #b52c1e;
+}
+
+.ingredients-heading h2 {
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: clamp(58px, 6vw, 100px);
+  font-weight: lighter;
+  line-height: 0.98;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #171614;
+}
+
+.ingredients-heading h2 span {
+  color: #b52c1e;
+}
+
+.ingredients-intro {
+  max-width: 660px;
+  margin-top: 30px;
+
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.9;
+
+  color: #756f68;
+}
+
+/* =========================================
+   INGREDIENT ROWS
+========================================= */
+
+.ingredients-list {
+  width: 100%;
+  border-top: 1px solid rgba(73, 58, 45, 0.25);
+}
+
+.ingredient-row {
+  width: 100%;
+  min-height: 105px;
+
+  display: grid;
+  grid-template-columns: 0.35fr 1.25fr 1.65fr 2.8fr;
+  column-gap: 35px;
+  align-items: center;
+
+  padding: 25px 0;
+
+  border-bottom: 1px solid rgba(73, 58, 45, 0.25);
+
+  transition: background 0.3s ease;
+}
+
+.ingredient-row:hover {
+  background: rgba(181, 44, 30, 0.025);
+}
+
+/* NUMBER */
+
+.ingredient-number {
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: #a63a30;
+}
+
+/* INGREDIENT NAME */
+
+.ingredient-name {
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: clamp(23px, 2vw, 32px);
+  font-weight: lighter;
+  line-height: 1.1;
+  letter-spacing: 1px;
+
+  color: #171614;
+}
+
+/* BOTANICAL NAME */
+
+.ingredient-botanical {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.6;
+
+  color: #756f68;
+}
+
+/* DESCRIPTION */
+
+.ingredient-description {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.9;
+
+  color: #625c54;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.ingredients-footer {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 55px;
+}
+
+.ingredients-footer-line {
+  width: 35px;
+  height: 1px;
+  flex-shrink: 0;
+  background: #b52c1e;
+}
+
+.ingredients-footer p {
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.8;
+
+  color: #756f68;
+}
+
+.ingredients-footer p span {
+  color: #b52c1e;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1600px) {
+  .ingredients-section {
+    padding: 160px 0 145px;
+  }
+
+  .ingredient-row {
+    min-height: 115px;
+    column-gap: 45px;
+  }
+
+  .ingredient-name {
+    font-size: 35px;
+  }
+
+  .ingredient-description {
+    font-size: 17px;
+  }
+}
+
+/* =========================================
+   TABLET / LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ingredients-section {
+    padding: 115px 0 105px;
+  }
+
+  .ingredients-container {
+    width: 88%;
+  }
+
+  .ingredient-row {
+    grid-template-columns: 45px 1.1fr 1.2fr 2fr;
+    column-gap: 22px;
+  }
+
+  .ingredient-name {
+    font-size: 25px;
+  }
+
+  .ingredient-botanical {
+    font-size: 14px;
+  }
+
+  .ingredient-description {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  /* .ingredients-section {
+    padding: 10px 0;
+  } */
+
+  .ingredients-side-label {
+    display: none;
+  }
+
+  .ingredients-container {
+    width: 90%;
+  }
+
+  .ingredients-heading {
+    margin-bottom: 65px;
+  }
+
+  .ingredient-row {
+    grid-template-columns: 45px 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 12px;
+    padding: 25px 0;
+  }
+
+  .ingredient-number {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .ingredient-name {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .ingredient-botanical {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .ingredient-description {
+    grid-column: 2 / 4;
+    grid-row: 2;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .ingredients-section {
+    padding: 80px 0 75px;
+  }
+
+  .ingredients-heading {
+    margin-bottom: 45px;
+  }
+
+  .ingredients-eyebrow {
+    font-size: 9px;
+    letter-spacing: 3px;
+    gap: 10px;
+    margin-bottom: 27px;
+  }
+
+  .ingredients-eyebrow-square {
+    width: 9px;
+    height: 9px;
+  }
+
+  .ingredients-heading h2 {
+    font-size: clamp(43px, 10.5vw, 65px);
+    line-height: 1;
+    letter-spacing: 0;
+  }
+
+  .ingredients-intro {
+    margin-top: 23px;
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  .ingredient-row {
+    grid-template-columns: 35px 1fr;
+    column-gap: 15px;
+    row-gap: 10px;
+    padding: 25px 0;
+  }
+
+  .ingredient-number {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 13px;
+  }
+
+  .ingredient-name {
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 25px;
+  }
+
+  .ingredient-botanical {
+    grid-column: 2;
+    grid-row: 2;
+    font-size: 14px;
+  }
+
+  .ingredient-description {
+    grid-column: 2;
+    grid-row: 3;
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .ingredients-footer {
+    margin-top: 35px;
+    gap: 12px;
+  }
+
+  .ingredients-footer p {
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+}
+
+/* VERY SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .ingredients-heading h2 {
+    font-size: 41px;
+  }
+
+  .ingredient-name {
+    font-size: 22px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .ingredient-row {
+    transition: none;
+  }
+}

@@ -1,0 +1,503 @@
+
+/* =========================================
+   HOW TO USE SECTION
+========================================= */
+
+.how-to-use-section {
+  width: 100%;
+  min-height: 800px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 80px 0;
+  background: #eeece5;
+  color: #171614;
+}
+
+.how-to-use-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image: linear-gradient(
+    to right,
+    transparent calc(100% - 1px),
+    rgba(73, 58, 45, 0.08) 100%
+  );
+
+  background-size: 300px 100%;
+}
+
+/* SIDE LABEL */
+
+.how-to-use-side-label {
+  position: absolute;
+  left: 29px;
+  top: 50%;
+
+  writing-mode: vertical-rl;
+  transform: translateY(-50%) rotate(180deg);
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+
+  color: #756f68;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+/* MAIN CONTAINER */
+
+.how-to-use-container {
+  width: 89%;
+  max-width: 1700px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  column-gap: 110px;
+  align-items: start;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   LEFT HEADING
+========================================= */
+
+.how-to-use-heading {
+  position: sticky;
+  top: 130px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.how-to-use-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 38px;
+
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 5px;
+
+  color: #756f68;
+}
+
+.how-to-use-eyebrow-square {
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+  background: #b52c1e;
+}
+
+.how-to-use-heading h2 {
+  width: 100%;
+
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: clamp(65px, 6.5vw, 112px);
+  font-weight: lighter;
+  line-height: 0.96;
+  letter-spacing: 2px;
+
+  color: #171614;
+  text-transform: uppercase;
+}
+
+.how-to-use-heading h2 span {
+  color: #b52c1e;
+}
+
+.how-to-use-intro {
+  max-width: 420px;
+  margin-top: 32px;
+
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.9;
+
+  color: #756f68;
+}
+
+/* LINK */
+
+.how-to-use-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+
+  margin-top: 38px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #a63a30;
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: #493a2d;
+  transition: color 0.3s ease;
+}
+
+.how-to-use-link svg {
+  color: #a63a30;
+  transition: transform 0.3s ease;
+}
+
+.how-to-use-link:hover {
+  color: #a63a30;
+}
+
+.how-to-use-link:hover svg {
+  transform: translate(4px, -4px);
+}
+
+/* =========================================
+   RIGHT CONTENT
+========================================= */
+
+.how-to-use-content {
+  width: 100%;
+  max-width: 850px;
+}
+
+/* LIST HEADER */
+
+.how-to-use-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(73, 58, 45, 0.25);
+
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+
+  color: #a63a30;
+}
+
+/* INSTRUCTION ITEMS */
+
+.how-to-use-item {
+  min-height: 120px;
+  display: grid;
+
+  grid-template-columns: 55px 1fr 25px;
+  column-gap: 25px;
+  align-items: center;
+
+  padding: 25px 0;
+  border-bottom: 1px solid rgba(73, 58, 45, 0.2);
+
+  transition: padding 0.3s ease;
+}
+
+.how-to-use-item:hover {
+  padding-left: 8px;
+}
+
+.how-to-use-number {
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: 35px;
+  line-height: 1;
+
+  color: #b52c1e;
+}
+
+.how-to-use-item-content h3 {
+  margin-bottom: 10px;
+
+  font-family: var(--font-heading);
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+
+  color: #29251f;
+}
+
+.how-to-use-item-content p {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.8;
+
+  color: #756f68;
+}
+
+.how-to-use-item-mark {
+  font-size: 18px;
+  color: rgba(181, 44, 30, 0.55);
+}
+
+/* =========================================
+   IMPORTANT WARNING
+========================================= */
+
+.how-to-use-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+
+  margin-top: 45px;
+  padding: 28px;
+
+  background: #f5f4f0;
+  border-left: 2px solid #b52c1e;
+}
+
+.how-to-use-warning-icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #b52c1e;
+  border-radius: 50%;
+
+  font-family: Georgia, serif;
+  font-size: 17px;
+
+  color: #b52c1e;
+}
+
+.how-to-use-warning-content {
+  flex: 1;
+}
+
+.how-to-use-warning-content span {
+  display: block;
+  margin-bottom: 12px;
+
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+
+  color: #a63a30;
+}
+
+.how-to-use-warning-content p {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.9;
+
+  color: #625c54;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1600px) {
+  .how-to-use-section {
+    padding: 160px 0 150px;
+  }
+
+  .how-to-use-container {
+    column-gap: 130px;
+  }
+
+  .how-to-use-heading h2 {
+    font-size: clamp(100px, 6.5vw, 120px);
+  }
+
+  .how-to-use-item {
+    min-height: 130px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1300px) {
+  .how-to-use-section {
+    padding: 110px 0;
+  }
+
+  .how-to-use-container {
+    width: 88%;
+    column-gap: 65px;
+  }
+
+  .how-to-use-heading h2 {
+    font-size: clamp(55px, 6vw, 85px);
+  }
+
+  .how-to-use-intro {
+    font-size: 16px;
+  }
+
+  .how-to-use-item {
+    grid-template-columns: 45px 1fr 20px;
+    column-gap: 18px;
+  }
+
+  .how-to-use-item-content h3 {
+    font-size: 21px;
+  }
+}
+
+/* =========================================
+   MOBILE / TABLET STACK
+========================================= */
+
+@media (max-width: 900px) {
+  .how-to-use-section {
+    min-height: auto;
+    padding: 100px 0;
+  }
+
+  .how-to-use-side-label {
+    display: none;
+  }
+
+  .how-to-use-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+    row-gap: 60px;
+  }
+
+  .how-to-use-heading {
+    position: relative;
+    top: auto;
+  }
+
+  .how-to-use-heading h2 {
+    font-size: clamp(65px, 11vw, 95px);
+  }
+
+  .how-to-use-intro {
+    max-width: 550px;
+  }
+
+  .how-to-use-content {
+    max-width: 750px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .how-to-use-section {
+    padding: 80px 0;
+  }
+
+  .how-to-use-container {
+    row-gap: 42px;
+  }
+
+  .how-to-use-eyebrow {
+    font-size: 9px;
+    letter-spacing: 3px;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .how-to-use-eyebrow-square {
+    width: 9px;
+    height: 9px;
+  }
+
+  .how-to-use-heading h2 {
+    font-size: clamp(47px, 11vw, 68px);
+    line-height: 1;
+  }
+
+  .how-to-use-intro {
+    margin-top: 23px;
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  .how-to-use-link {
+    margin-top: 27px;
+    font-size: 9px;
+    letter-spacing: 1.4px;
+  }
+
+  .how-to-use-list-heading {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .how-to-use-item {
+    min-height: 105px;
+    grid-template-columns: 35px 1fr;
+    column-gap: 15px;
+    padding: 22px 0;
+  }
+
+  .how-to-use-number {
+    font-size: 29px;
+  }
+
+  .how-to-use-item-content h3 {
+    font-size: 19px;
+    margin-bottom: 7px;
+  }
+
+  .how-to-use-item-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .how-to-use-item-mark {
+    display: none;
+  }
+
+  .how-to-use-warning {
+    gap: 15px;
+    margin-top: 30px;
+    padding: 22px 18px;
+  }
+
+  .how-to-use-warning-content span {
+    font-size: 8px;
+    letter-spacing: 1.7px;
+  }
+
+  .how-to-use-warning-content p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+}
+
+/* VERY SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .how-to-use-heading h2 {
+    font-size: 44px;
+  }
+
+  .how-to-use-item-content h3 {
+    font-size: 17px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .how-to-use-item,
+  .how-to-use-link,
+  .how-to-use-link svg {
+    transition: none;
+  }
+}

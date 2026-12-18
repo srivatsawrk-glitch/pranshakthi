@@ -1,0 +1,302 @@
+
+/* ==============================
+   HEADER
+============================== */
+
+.site-header {
+  width: 100%;
+  height: 72px;
+
+  background: rgba(245, 244, 240, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-top: 4px solid #49372e;
+  border-bottom: 1px solid rgba(73, 58, 45, 0.10);
+
+  box-shadow: 0 4px 18px rgba(41, 37, 31, 0.07);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-inner {
+  width: 89%;
+  max-width: 1700px;
+  height: 68px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+
+/* ==============================
+   BRAND
+============================== */
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.brand-name {
+  font-family: Arial, sans-serif;
+  font-size: 21px;
+  font-weight: 750;
+  letter-spacing: 2.5px;
+  color: #24221f;
+  white-space: nowrap;
+}
+
+.brand-product {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 8px;
+  color: #a63a30;
+  white-space: nowrap;
+}
+
+.header-brand .brand-product {
+  position: relative;
+  transform: translateY(4px);
+}
+
+/* ==============================
+   DESKTOP NAVIGATION
+============================== */
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+
+  gap: clamp(14px, 2vw, 32px);
+  margin-left: auto;
+  margin-right: 40px;
+
+  white-space: nowrap;
+  transform: translateY(4px);
+}
+
+.desktop-nav a {
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: #514d48;
+
+  white-space: nowrap;
+  flex-shrink: 0;
+
+  transition: color 0.25s ease;
+}
+
+.desktop-nav a:hover {
+  color: #ad3024;
+}
+
+/* ==============================
+   HEADER CTA
+============================== */
+
+.header-cta {
+  height: 40px;
+  min-width: 94px;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #b52c1e;
+  color: #fff;
+
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+
+  transition: background 0.3s ease;
+  flex-shrink: 0;
+}
+
+.header-cta:hover {
+  background: #84251d;
+}
+
+/* ==============================
+   MOBILE MENU BUTTON
+============================== */
+
+.mobile-menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #49372e;
+  padding: 8px;
+}
+
+/* ==============================
+   MOBILE NAVIGATION
+============================== */
+
+.mobile-nav {
+  display: none;
+}
+
+/* ==============================
+   MEDIUM SCREENS
+============================== */
+
+@media (max-width: 1200px) {
+  .header-inner {
+    width: 94%;
+  }
+
+  .brand-name {
+    font-size: 17px;
+    letter-spacing: 2px;
+  }
+
+  .brand-product {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .header-brand {
+    gap: 7px;
+  }
+
+  .desktop-nav {
+    gap: 13px;
+    margin-right: 18px;
+  }
+
+  .desktop-nav a {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .header-cta {
+    min-width: 82px;
+    padding: 0 14px;
+  }
+}
+
+/* ==============================
+   TABLET AND MOBILE
+============================== */
+
+@media (max-width: 900px) {
+  .desktop-nav,
+  .header-cta {
+    display: none;
+  }
+
+  .header-inner {
+    width: 90%;
+  }
+
+  .mobile-menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mobile-nav {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+
+    background: rgba(245, 244, 240, 0.94);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 0 5%;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+
+    border-bottom: 0 solid rgba(73, 55, 46, 0.15);
+
+    box-shadow: 0 8px 18px rgba(41, 37, 31, 0.04);
+
+    transition:
+      max-height 0.4s ease,
+      opacity 0.3s ease,
+      padding 0.3s ease;
+  }
+
+  .mobile-nav-open {
+    max-height: 600px;
+    opacity: 1;
+    padding: 20px 5% 30px;
+    border-bottom-width: 1px;
+  }
+
+  .mobile-nav a {
+    padding: 15px 0;
+
+    border-bottom: 1px solid rgba(73, 55, 46, 0.12);
+
+    color: #49372e;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+
+  .mobile-nav .mobile-nav-cta {
+    margin-top: 18px;
+    padding: 14px 20px;
+
+    text-align: center;
+    background: #b52c1e;
+    color: white;
+
+    border: none;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 480px) {
+  .brand-name {
+    font-size: 16px;
+    letter-spacing: 2px;
+  }
+
+  .brand-product {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .header-brand {
+    gap: 7px;
+  }
+}
+
+/* ==============================
+   REDUCED MOTION
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .desktop-nav a,
+  .header-cta,
+  .mobile-nav {
+    transition: none;
+  }
+}

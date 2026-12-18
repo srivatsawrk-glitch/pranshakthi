@@ -1,0 +1,345 @@
+
+/* =========================================
+   INTRODUCTION SECTION
+========================================= */
+
+.introduction-section {
+  width: 100%;
+  min-height: 790px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
+  background-color: #f5f4f0;
+  color: #171614;
+}
+
+/* Vertical Background Grid */
+
+.introduction-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image: linear-gradient(
+    to right,
+    transparent calc(100% - 1px),
+    rgba(73, 58, 45, 0.09) 100%
+  );
+
+  background-size: 300px 100%;
+}
+
+/* =========================================
+   SIDE LABEL
+========================================= */
+
+.introduction-side-label {
+  position: absolute;
+  left: 29px;
+  top: 50%;
+
+  writing-mode: vertical-rl;
+  transform: translateY(-50%) rotate(180deg);
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+
+  color: #756f68;
+  white-space: nowrap;
+
+  z-index: 2;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.introduction-container {
+  width: 89%;
+  max-width: 1700px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 105px;
+
+  align-items: center;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   LEFT COLUMN
+========================================= */
+
+.introduction-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Eyebrow */
+
+.introduction-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-bottom: 38px;
+
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 5px;
+
+  color: #756f68;
+}
+
+.introduction-eyebrow-square {
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+
+  background: #b52c1e;
+}
+
+/* Main Heading */
+
+.introduction-heading h2 {
+  width: 100%;
+
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: clamp(65px, 5.8vw, 112px);
+  font-weight: lighter;
+
+  line-height: 0.99;
+  letter-spacing: 2px;
+
+  color: #171614;
+  text-transform: uppercase;
+}
+
+/* =========================================
+   RIGHT COLUMN
+========================================= */
+
+.introduction-content {
+  width: 100%;
+  max-width: 790px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 32px;
+
+  padding-top: 5px;
+}
+
+/* Paragraphs */
+
+.introduction-content > p {
+  width: 100%;
+
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 400;
+
+  line-height: 1.8;
+  color: #756f68;
+}
+
+/* First Paragraph */
+
+.introduction-content .introduction-lead {
+  font-size: 21px;
+  line-height: 2;
+  color: #756f68;
+}
+
+/* =========================================
+   HIGHLIGHTED STATEMENT
+========================================= */
+
+.introduction-highlight {
+  width: 100%;
+
+  border-left: 2px solid #b52c1e;
+
+  padding: 8px 0 8px 35px;
+  margin: 4px 0;
+}
+
+.introduction-highlight p {
+  font-family: var(--font-heading);
+  font-size: 29px;
+  font-weight: 400;
+  font-style: italic;
+
+  line-height: 1.65;
+  color: #29251f;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1600px) {
+  .introduction-container {
+    column-gap: 125px;
+  }
+
+  .introduction-heading h2 {
+    font-size: clamp(100px, 5.8vw, 115px);
+  }
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1300px) {
+  .introduction-section {
+    min-height: 700px;
+  }
+
+  .introduction-container {
+    width: 88%;
+    column-gap: 65px;
+  }
+
+  .introduction-heading h2 {
+    font-size: clamp(55px, 6vw, 80px);
+  }
+
+  .introduction-content {
+    gap: 25px;
+  }
+
+  .introduction-content > p {
+    font-size: 16px;
+  }
+
+  .introduction-content .introduction-lead {
+    font-size: 18px;
+  }
+
+  .introduction-highlight p {
+    font-size: 23px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .introduction-section {
+    min-height: auto;
+  }
+
+  .introduction-side-label {
+    display: none;
+  }
+
+  .introduction-container {
+    width: 90%;
+
+    grid-template-columns: 1fr;
+    row-gap: 55px;
+
+    padding: 100px 0;
+  }
+
+  .introduction-heading h2 {
+    font-size: clamp(65px, 10vw, 95px);
+  }
+
+  .introduction-content {
+    max-width: 750px;
+    padding-top: 0;
+  }
+
+  .introduction-content > p {
+    font-size: 17px;
+  }
+
+  .introduction-highlight p {
+    font-size: 25px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .introduction-container {
+    width: 90%;
+    padding: 75px 0;
+    row-gap: 40px;
+  }
+
+  .introduction-eyebrow {
+    font-size: 9px;
+    letter-spacing: 3px;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .introduction-eyebrow-square {
+    width: 9px;
+    height: 9px;
+  }
+
+  .introduction-heading h2 {
+    font-size: clamp(45px, 10.5vw, 65px);
+    letter-spacing: -0.5px;
+    line-height: 1.02;
+  }
+
+  .introduction-content {
+    gap: 23px;
+  }
+
+  .introduction-content > p {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .introduction-content .introduction-lead {
+    font-size: 16px;
+    line-height: 1.9;
+  }
+
+  .introduction-highlight {
+    padding-left: 20px;
+  }
+
+  .introduction-highlight p {
+    font-size: 21px;
+    line-height: 1.55;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .introduction-heading h2 {
+    font-size: 42px;
+  }
+
+  .introduction-eyebrow {
+    letter-spacing: 2px;
+  }
+}

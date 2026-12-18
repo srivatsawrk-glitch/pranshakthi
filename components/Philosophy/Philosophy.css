@@ -1,0 +1,405 @@
+
+/* =========================================
+   PHILOSOPHY SECTION
+========================================= */
+
+.philosophy-section {
+  width: 100%;
+  min-height: 790px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #f5f4f0;
+  color: #171614;
+}
+
+/* Background Grid */
+
+.philosophy-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image: linear-gradient(
+    to right,
+    transparent calc(100% - 1px),
+    rgba(73, 58, 45, 0.09) 100%
+  );
+
+  background-size: 300px 100%;
+}
+
+/* =========================================
+   VERTICAL SIDE LABEL
+========================================= */
+
+.philosophy-side-label {
+  position: absolute;
+  left: 29px;
+  top: 50%;
+
+  writing-mode: vertical-rl;
+  transform: translateY(-50%) rotate(180deg);
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+
+  color: #756f68;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.philosophy-container {
+  width: 89%;
+  max-width: 1700px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 105px;
+  align-items: center;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   LEFT COLUMN - CONTENT
+========================================= */
+
+.philosophy-content {
+  grid-column: 1;
+  grid-row: 1;
+
+  width: 100%;
+  max-width: 790px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 36px;
+
+  padding-top: 5px;
+}
+
+/* Main Paragraph */
+
+.philosophy-lead {
+  width: 100%;
+
+  font-family: var(--font-body);
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 2;
+
+  color: #756f68;
+}
+
+/* =========================================
+   HIGHLIGHTED STATEMENT
+========================================= */
+
+.philosophy-highlight {
+  width: 100%;
+
+  border-left: 2px solid #b52c1e;
+
+  padding: 8px 0 8px 35px;
+  margin: 4px 0;
+}
+
+.philosophy-highlight p {
+  font-family: var(--font-heading);
+  font-size: 29px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.65;
+
+  color: #29251f;
+}
+
+/* =========================================
+   CTA LINK
+========================================= */
+
+.philosophy-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+
+  margin-top: 5px;
+  padding-bottom: 12px;
+
+  border-bottom: 1px solid #a63a30;
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: #493a2d;
+
+  transition: color 0.3s ease;
+}
+
+.philosophy-link svg {
+  color: #a63a30;
+  transition: transform 0.3s ease;
+}
+
+.philosophy-link:hover {
+  color: #a63a30;
+}
+
+.philosophy-link:hover svg {
+  transform: translate(4px, -4px);
+}
+
+/* =========================================
+   RIGHT COLUMN - HEADING
+========================================= */
+
+.philosophy-heading {
+  grid-column: 2;
+  grid-row: 1;
+
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Eyebrow */
+
+.philosophy-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-bottom: 38px;
+
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 5px;
+
+  color: #756f68;
+}
+
+.philosophy-eyebrow-square {
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+
+  background: #b52c1e;
+}
+
+/* Main Heading */
+
+.philosophy-heading h2 {
+  width: 100%;
+
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: clamp(65px, 5.8vw, 112px);
+  font-weight: lighter;
+
+  line-height: 0.99;
+  letter-spacing: 2px;
+
+  color: #171614;
+  text-transform: uppercase;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1600px) {
+  .philosophy-container {
+    column-gap: 125px;
+  }
+
+  .philosophy-heading h2 {
+    font-size: clamp(100px, 5.8vw, 115px);
+  }
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1300px) {
+  .philosophy-section {
+    min-height: 700px;
+  }
+
+  .philosophy-container {
+    width: 88%;
+    column-gap: 65px;
+  }
+
+  .philosophy-heading h2 {
+    font-size: clamp(55px, 6vw, 80px);
+  }
+
+  .philosophy-content {
+    gap: 27px;
+  }
+
+  .philosophy-lead {
+    font-size: 18px;
+  }
+
+  .philosophy-highlight p {
+    font-size: 23px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .philosophy-section {
+    min-height: auto;
+  }
+
+  .philosophy-side-label {
+    display: none;
+  }
+
+  .philosophy-container {
+    width: 90%;
+
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+
+    row-gap: 45px;
+    padding: 100px 0;
+  }
+
+  /* Heading first */
+
+  .philosophy-heading {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .philosophy-heading h2 {
+    font-size: clamp(65px, 10vw, 95px);
+  }
+
+  /* Content second */
+
+  .philosophy-content {
+    grid-column: 1;
+    grid-row: 2;
+
+    max-width: 750px;
+  }
+
+  .philosophy-lead {
+    font-size: 17px;
+  }
+
+  .philosophy-highlight p {
+    font-size: 25px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .philosophy-container {
+    width: 90%;
+    padding: 75px 0;
+    row-gap: 40px;
+  }
+
+  .philosophy-heading {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .philosophy-eyebrow {
+    font-size: 9px;
+    letter-spacing: 3px;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .philosophy-eyebrow-square {
+    width: 9px;
+    height: 9px;
+  }
+
+  .philosophy-heading h2 {
+    font-size: clamp(45px, 10.5vw, 65px);
+    letter-spacing: -0.5px;
+    line-height: 1.02;
+  }
+
+  .philosophy-content {
+    grid-column: 1;
+    grid-row: 2;
+    gap: 25px;
+  }
+
+  .philosophy-lead {
+    font-size: 16px;
+    line-height: 1.9;
+  }
+
+  .philosophy-highlight {
+    padding-left: 20px;
+  }
+
+  .philosophy-highlight p {
+    font-size: 21px;
+    line-height: 1.55;
+  }
+
+  .philosophy-link {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    gap: 10px;
+    line-height: 1.8;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .philosophy-heading h2 {
+    font-size: 42px;
+  }
+
+  .philosophy-eyebrow {
+    letter-spacing: 2px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .philosophy-link,
+  .philosophy-link svg {
+    transition: none;
+  }
+}

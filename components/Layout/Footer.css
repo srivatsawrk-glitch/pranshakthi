@@ -1,0 +1,207 @@
+
+.site-footer {
+  width: 100%;
+  background: #eeeae5;
+  color: #29251f;
+  border-top: 1px solid rgba(73, 58, 45, 0.12);
+}
+
+.footer-main {
+  width: 89%;
+  max-width: 1700px;
+  min-height: 310px;
+  margin: 0 auto;
+  padding: 72px 0 65px;
+
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  column-gap: 100px;
+}
+
+/* Brand */
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-brand-link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-brand-name {
+  font-family: Arial, sans-serif;
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  line-height: 1.2;
+  color: #24221f;
+}
+
+.footer-brand-product {
+  margin-top: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  color: #a63a30;
+}
+
+.footer-tagline {
+  margin-top: 27px;
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.6;
+  color: #493a2d;
+}
+
+.footer-description {
+  max-width: 470px;
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #756f68;
+}
+
+/* Quick Links */
+
+.footer-index {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-column-label {
+  display: block;
+  margin-bottom: 22px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  color: #71685f;
+}
+
+.footer-index nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.footer-index nav a {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #29251f;
+  transition: color 0.25s ease;
+}
+
+.footer-index nav a:hover {
+  color: #a63a30;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .footer-main {
+    width: 90%;
+    grid-template-columns: 1fr 0.8fr;
+    column-gap: 50px;
+    padding: 65px 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    padding: 55px 0;
+  }
+
+  .footer-brand-name {
+    font-size: 25px;
+    letter-spacing: 3px;
+  }
+
+  .footer-brand-product {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+
+  .footer-tagline {
+    font-size: 19px;
+  }
+
+  .footer-description {
+    font-size: 14px;
+  }
+
+  .footer-index nav a {
+    font-size: 14px;
+  }
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+  width: 100%;
+  border-top: 1px solid rgba(73, 58, 45, 0.16);
+}
+
+.footer-bottom-inner {
+  width: 89%;
+  max-width: 1700px;
+  min-height: 102px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.footer-copyright {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #756f68;
+}
+
+.footer-disclaimer {
+  max-width: 750px;
+  justify-self: end;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #756f68;
+}
+
+/* Responsive Footer Bottom */
+
+@media (max-width: 900px) {
+  .footer-bottom-inner {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 25px 0;
+  }
+
+  .footer-disclaimer {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-bottom-inner {
+    padding: 22px 0;
+    gap: 12px;
+  }
+
+  .footer-copyright {
+    font-size: 12px;
+  }
+
+  .footer-disclaimer {
+    font-size: 11px;
+  }
+}
