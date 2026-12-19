@@ -25,8 +25,8 @@ export default function Header() {
 
         {/* Brand */}
         <a href="#home" className="header-brand" onClick={closeMenu}>
-          <span className="brand-name">GAU PRASAD</span>
-          <span className="brand-product">PRANASHAKTI</span>
+          <span className="brand-product">GAU PRASAD's</span>
+          <span className="brand-name">PRANASHAKTI</span>
         </a>
 
         {/* Desktop Navigation */}
@@ -39,8 +39,8 @@ export default function Header() {
         </nav>
 
         {/* Header CTA */}
-        <a href="#contact" className="header-cta">
-          BEGIN
+        <a href="https://gauprasadstore.in" className="header-cta">
+          SHOP NOW
         </a>
 
         {/* Mobile Menu Button */}
@@ -66,11 +66,11 @@ export default function Header() {
           </a>
         ))}
         <a
-          href="#about-pranashakti"
+          href="https://gauprasadstore.in"
           className="mobile-nav-cta"
           onClick={closeMenu}
         >
-          BEGIN
+          SHOP NOW
         </a>
       </div>
     </header>

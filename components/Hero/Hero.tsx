@@ -75,7 +75,7 @@ export default function Hero() {
 
             <div className="hero-image-inner">
               <Image
-                src="/images/pranashakti-product.png"
+                src="/images/pranashakti.jpeg"
                 alt="Gau Prasad Pranashakti Ghrita Nasya"
                 fill
                 priority
